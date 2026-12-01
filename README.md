@@ -173,5 +173,8 @@ return 0;
 
 # Output:
 <img width="1142" height="410" alt="image" src="https://github.com/user-attachments/assets/eb00ec14-76fd-4207-9366-dd601e3fe9a4" />
+
+
 # Result:
+
 The program is executed successfully
